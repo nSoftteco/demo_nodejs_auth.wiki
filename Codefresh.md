@@ -1,7 +1,7 @@
 ### [Codefresh](https://codefresh.io/)
 
 * [Sign in or sign up to your github account] (https://github.com). 
-* Fork [app demo project](https://github.com/nSoftteco/demo_nodejs_auth.git) to your github account.
+* Fork [demo_nodejs_auth project](https://github.com/nSoftteco/demo_nodejs_auth.git) to your github account.
 * Sign up or sign in to [codefresh](https://codefresh.io) account using github.
 * From the Codefresh console, click the `SERVICES` option on the left.
 * Click `ADD SERVICE`.
@@ -87,7 +87,7 @@ mongo:
 ![image](https://github.com/nSoftteco/demo_nodejs_auth/blob/master/manual/Screenshot%202016-03-05%2014.36.20.png)
 
 * Click the rocket icon to LAUNCH your composition.
-* Click on generated link to see demo application.
+* Click on generated link to see demo_nodejs_auth application.
 
 ![image](https://github.com/nSoftteco/demo_nodejs_auth/blob/master/manual/Screenshot%202016-03-05%2014.36.06.png)
 
