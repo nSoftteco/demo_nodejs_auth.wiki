@@ -4,7 +4,7 @@
 * From the Codefresh console, click the `SERVICES` option on the left.
 * Click `ADD SERVICE`.
 
-![image](/)
+![image](https://github.com/nSoftteco/demo_nodejs_auth/blob/master/manual/image_localhost_app.png)
 
 * Select [app demo project](https://github.com/nSoftteco/demo_nodejs_auth.git) and then click `NEXT`.
 * On the tab `Dockerfile` clik on the `NO, I DON’T HAVE A DOCKERFILE`.
