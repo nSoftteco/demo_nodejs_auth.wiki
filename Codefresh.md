@@ -59,7 +59,7 @@ Three next steps are optional. You can skip them by clicking on the `CREATE` but
 
 ![image](https://github.com/nSoftteco/demo_nodejs_auth/blob/master/manual/Screenshot%202016-03-05%2014.26.03.png)
 
-* Enter name for new composition and click the `+` icon to add a service to the composition.
+* Enter name for a new composition and click the `+` icon to add a service to the composition.
 * Select your service from the `Pre-configured service` option and click `ADD`.
 
 ![image](https://github.com/nSoftteco/demo_nodejs_auth/blob/master/manual/Screenshot%202016-03-05%2014.27.04.png)
