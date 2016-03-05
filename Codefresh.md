@@ -21,7 +21,7 @@ Next three steps are optional. You can skip them by clicking on the `CREATE` but
 * On the tab `Customize` you can changed default Dockerfile and click `NEXT`.
 * On the tab `Test` you can specify optional bash script will be run to test your code and click `CREATE`.
 
-* Review the results and click Close & Build.
+* Review the results and click `Close & Build`.
 ![image](https://github.com/nSoftteco/demo_nodejs_auth/blob/master/manual/Screenshot%202016-03-05%2013.59.51.png)
 
 * Click `BUILDS` on the left, in the sidebar navigation.
@@ -33,13 +33,11 @@ Next three steps are optional. You can skip them by clicking on the `CREATE` but
 
 ![image](https://github.com/nSoftteco/demo_nodejs_auth/blob/master/manual/Screenshot%202016-03-05%2014.04.01.png)
 
-* Click on your avatar in the upper right corner to pull down the menu.
-* Click `ACCOUNT MANAGEMENT` to access your account settings.
+* Click on your avatar in the upper right corner to pull down the menu and go to `ACCOUNT MANAGEMENT` to access your account settings.
 
 ![image](https://github.com/nSoftteco/demo_nodejs_auth/blob/master/manual/Screenshot%202016-03-05%2014.06.45.png)
 
-* Click `INTEGRATION`.
-* Activate docker hub integration.
+* Click `INTEGRATION`and activate the docker hub integration.
 * If you don't have a docker hub account, you can create it from [here](https://hub.docker.com/). 
 * Then enter your Docker Hub username and password in the fields to docker hub integration with codefresh and click `SAVE`.
 
@@ -61,17 +59,13 @@ Next three steps are optional. You can skip them by clicking on the `CREATE` but
 
 ![image](https://github.com/nSoftteco/demo_nodejs_auth/blob/master/manual/Screenshot%202016-03-05%2014.26.03.png)
 
-* Enter name for new composition
-* Click the `+` icon to add a service to the composition.
-* Select the your service from the `Pre-configured service` option.
-* Click ADD.
+* Enter name for new composition and click the `+` icon to add a service to the composition.
+* Select the your service from the `Pre-configured service` option and click `ADD`.
 
 ![image](https://github.com/nSoftteco/demo_nodejs_auth/blob/master/manual/Screenshot%202016-03-05%2014.27.04.png)
 
-* Click the `+` icon to add another service to the composition.
-* Choose `Pre-built image`.
-* Type mongo into the field.
-* Click ADD.
+* Click the `+` icon to add another service to the composition and choose `Pre-built image`.
+* Type mongo into the field and click `ADD`.
 
 ![image](https://github.com/nSoftteco/demo_nodejs_auth/blob/master/manual/Screenshot%202016-03-05%2014.29.47.png)
 
@@ -88,7 +82,7 @@ mongo:
   image: mongo
 
 ```
-* Click SAVE.
+* Click `SAVE` button.
 
 [image](https://github.com/nSoftteco/demo_nodejs_auth/blob/master/manual/Screenshot%202016-03-05%2014.36.20.png)
 
