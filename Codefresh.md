@@ -12,11 +12,12 @@
 
 ![image](/)
 
+Next three steps are optional. You can skip them by clicking on the `CREATE` button.
 * Click `NEXT`.
 * On the tab `Customize` you can changed default Dockerfile and click `NEXT`.
 * On the tab `Test` you can specify optional bash script will be run to test your code and click `CREATE`.
-* Review the results and click Close & Build.
 
+* Review the results and click Close & Build.
 ![image](/)
 
 * Click `BUILDS` on the left, in the sidebar navigation.
@@ -46,7 +47,7 @@
 
 ![image](/)
 
-* Click Push to Docker Registry and then click Docker Hub.
+* Click `Push to Docker Registry` and then click Docker Hub.
 * Click `SAVE`
 * Click COMPOSITIONS on the left, in the sidebar navigation.
 * Click ADD NEW COMPOSITION.
@@ -54,14 +55,14 @@
 ![image](/)
 
 * Enter name for new composition
-* Click the + icon to add a service to the composition.
+* Click the `+` icon to add a service to the composition.
 
 ![image](/)
 
-* Select the your service from the Pre-configured service option.
+* Select the your service from the `Pre-configured service` option.
 * Click ADD.
-* Click the + icon to add another service to the composition.
-* Click Pre-built image.
+* Click the `+` icon to add another service to the composition.
+* Choose `Pre-built image`.
 * Type mongo into the field.
 * Click ADD.
 
