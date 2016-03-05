@@ -18,8 +18,8 @@
 
 Next three steps are optional. You can skip them by clicking on the `CREATE` button during the previous step.
 * Click `NEXT`.
-* On the tab `Customize` you can changed default Dockerfile and click `NEXT`.
-* On the tab `Test` you can specify optional bash script will be run to test your code and click `CREATE`.
+* On the tab `Customize` you can change default Dockerfile and click `NEXT`.
+* On the tab `Test` you can specify optional bash script. This script will be run to test your code. Then click `CREATE`.
 
 * Review the results and click `Close & Build`.
 ![image](https://github.com/nSoftteco/demo_nodejs_auth/blob/master/manual/Screenshot%202016-03-05%2013.59.51.png)
