@@ -1,10 +1,12 @@
 ### Using [codefresh](https://codefresh.io/)
 
+* [Sign in or sign up to your github account] (https://github.com). 
 * Fork [app demo project](https://github.com/nSoftteco/demo_nodejs_auth.git)
+* Sign up or sign in to [codefresh](https://codefresh.io) account using github.
 * From the Codefresh console, click the `SERVICES` option on the left.
 * Click `ADD SERVICE`.
 
-![image](https://github.com/nSoftteco/demo_nodejs_auth/blob/master/manual/image_localhost_app.png)
+![image](https://github.com/nSoftteco/demo_nodejs_auth/blob/master/manual/Screenshot%202016-03-05%2013.53.07.png)
 
 * Select [app demo project](https://github.com/nSoftteco/demo_nodejs_auth.git) and then click `NEXT`.
 * On the tab `Dockerfile` clik on the `NO, I DON’T HAVE A DOCKERFILE`.
