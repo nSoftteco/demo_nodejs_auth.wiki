@@ -43,7 +43,7 @@ Three next steps are optional. You can skip them by clicking on the `CREATE` but
 
 ![image](https://github.com/nSoftteco/demo_nodejs_auth/blob/master/manual/Screenshot%202016-03-05%2014.20.15.png)
 
-* Back to `BUILDS` on the left, in the sidebar navigation and click on the (gear icon) for your new Service.
+* Back to `BUILDS` on the left, in the sidebar navigation and click on the gear icon for your new Service.
 
 ![image](https://github.com/nSoftteco/demo_nodejs_auth/blob/master/manual/Screenshot%202016-03-05%2014.22.37.png)
 
