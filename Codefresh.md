@@ -84,7 +84,7 @@ mongo:
 ```
 * Click `SAVE` button.
 
-[image](https://github.com/nSoftteco/demo_nodejs_auth/blob/master/manual/Screenshot%202016-03-05%2014.36.20.png)
+![image](https://github.com/nSoftteco/demo_nodejs_auth/blob/master/manual/Screenshot%202016-03-05%2014.36.20.png)
 
 * Click the rocket icon to LAUNCH your composition.
 * Click on generated link to see you application.
